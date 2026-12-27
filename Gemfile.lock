@@ -104,7 +104,7 @@ GEM
     connection_pool (3.0.3)
     crass (1.0.10)
     date (3.7.1)
-    debug (1.13.0)
+    debug (1.13.3)
       irb (~> 1.17)
       reline (>= 0.3.8)
     dotenv (3.2.0)
@@ -261,7 +261,7 @@ GEM
       logger
       prism (>= 1.6.0)
       tsort
-    rdoc (8.1.0)
+    rdoc (8.2.0)
       erb
       prism (>= 1.6.0)
       rbs (>= 4.0.0)
